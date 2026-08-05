@@ -21,7 +21,7 @@ The system is built using **Python**, **OpenCV**, and **TensorFlow/Keras**. It i
 -   **Visualization:** Matplotlib
 
 ## 📂 Project Structure
-```
+```text
 FaceMaskDetection/
 ├── dataset/                # Generated dataset (created by running script 1)
 │   ├── with_mask/
@@ -31,11 +31,3 @@ FaceMaskDetection/
 ├── 3_detect_mask.py        # Main script for real-time detection
 ├── haarcascade_...xml      # Face detection algorithm (auto-loaded)
 └── requirements.txt        # List of dependencies
-```
-
-## ⚙️ How It Works
-1.  **Data Collection:** We capture identifying facial images using a webcam to build a custom dataset.
-2.  **Preprocessing:** Images are converted to grayscale and resized to 100x100 pixels.
-3.  **Training:** A Convolutional Neural Network (CNN) learns to distinguish between masked and unmasked faces.
-4.  **Detection:** The model runs live on the webcam feed, detecting faces and predicting the mask status.
-
